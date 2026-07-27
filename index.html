@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اولین سایت من</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">Yalda <span>Dev</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">خانه</a></li>
+                <li><a href="#">درباره من</a></li>
+                <li><a href="#">نمونه کارها</a></li>
+                <li><a href="#">تماس</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>سلام من یلدا هستم</h1>
+        <p>این اولین سایت من است و من تازه طراحی سایت را شروع کردم.</p>
+        <!-- این پاراگراف برای نمایش پیام دکمه "درباره من" استفاده می‌شود -->
+        <p id="message">من در حال یادگیری طراحی سایت هستم.</p>
+        <button id="aboutBtn">درباره من</button>
+    </main>
+
+    <section class="contact-section">
+        <h2>تماس با ما</h2>
+        <!-- در HTML باید برای فیلد پیام از textarea استفاده کنیم -->
+        <form id="contactForm">
+            <input type="text" placeholder="نام شما">
+            <input type="email" placeholder="ایمیل شما">
+            <textarea id="userMessage" placeholder="پیام شما"></textarea>
+            <button type="submit">ارسال</button>
+        </form>
+    </section>
+
+    <!-- تگ اسکریپت همیشه بهتر است قبل از بسته شدن body باشد -->
+    <script src="script.js"></script>
+</body>
+</html>
